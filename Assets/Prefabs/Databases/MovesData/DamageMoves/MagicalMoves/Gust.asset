@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9c9f9fd11a6f9846b66ebbc9f48af89, type: 3}
+  m_Name: Gust
+  m_EditorClassIdentifier: 
+  moveName: Gust
+  description: Creates a gust.
+  kingdom: 6
+  type: 1
+  usesTotal: 20
+  accuracy: 100
+  doesDamage: 1
+  power: 3
+  doesApplyEffect: 0
+  effects: []

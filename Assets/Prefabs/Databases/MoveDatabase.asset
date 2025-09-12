@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d272e9b29bf2a542ab41685dbc511e6, type: 3}
+  m_Name: MoveDatabase
+  m_EditorClassIdentifier: 
+  moveList:
+  - {fileID: 11400000, guid: 3330d6c7fae74f745b4077397becffbe, type: 2}
+  - {fileID: 11400000, guid: c8ace6b6288876e4a85bd531a5fb607c, type: 2}
+  - {fileID: 11400000, guid: 1fe39a6e0bbc5a54585237b792b54b67, type: 2}
+  - {fileID: 11400000, guid: 59aed0a61d17da44091ee8d17de7e735, type: 2}

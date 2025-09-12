@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68f261ebacb234a478c15bfe3986d62f, type: 3}
+  m_Name: Penguin
+  m_EditorClassIdentifier: 
+  beastName: Penguin
+  model: {fileID: 4706557183826957420, guid: f5bb9ccfb665c684c9dfa077d32b670d, type: 3}
+  kingdoms: 0200000009000000
+  basePysicalAttack: 40
+  baseMagicalAttack: 80
+  basePhysicalDefense: 40
+  baseMagicalDefense: 40
+  baseSpeed: 120
+  baseHealthPoints: 40

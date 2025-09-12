@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68f261ebacb234a478c15bfe3986d62f, type: 3}
+  m_Name: Dog
+  m_EditorClassIdentifier: 
+  beastName: Dog
+  model: {fileID: 7049467765325505265, guid: 4163a1d85540572449843ae8290ff6d6, type: 3}
+  kingdoms: 01000000
+  basePysicalAttack: 60
+  baseMagicalAttack: 100
+  basePhysicalDefense: 60
+  baseMagicalDefense: 70
+  baseSpeed: 80
+  baseHealthPoints: 80
